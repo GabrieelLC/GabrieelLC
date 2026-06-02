@@ -53,8 +53,9 @@ A web system for managing hotel reservations and guests, built with a practical 
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gabrielliduino&show_icons=true&theme=github_dark&hide_border=true&count_private=true&hide=stars,contribs)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielliduino&layout=compact&theme=github_dark&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GabrieelLC&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GabrieelLC&layout=compact&theme=github_dark&hide_border=true)
 
 </div>
 
