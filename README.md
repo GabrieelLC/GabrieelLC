@@ -47,19 +47,6 @@ A gamified platform for learning JavaScript, focused on programming logic and ha
 **[Hotel Management System](https://github.com/GabrieelLC/Sistema-Hotel.git)**
 A web system for managing hotel reservations and guests, built with a practical approach in an academic context.
 
----
-
-## Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GabrieelLC&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GabrieelLC&layout=compact&theme=github_dark&hide_border=true)
-
-</div>
-
----
 
 ## Contact
 
